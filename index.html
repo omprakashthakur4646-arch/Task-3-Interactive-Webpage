@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive Webpage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <h1>Meetings Forum</h1>
+    <nav>
+      <ul>
+        <li class="dropdown">
+          <button class="dropbtn">Menu ▼</button>
+          <div class="dropdown-content" id="dropdownMenu">
+            <a href="#section1">Section 1</a>
+            <a href="#section2">Section 2</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="section1">
+      <h2>Section 1</h2>
+      <p>This is the first content section.</p>
+      <button id="openModalBtn">Open Modal</button>
+    </section>
+
+    <section id="section2">
+      <h2>Section 2</h2>
+      <p>This is the second content section.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Name:</label>
+        <input id="name" type="text" placeholder="Enter your name" required />
+
+        <label for="email">Email:</label>
+        <input id="email" type="email" placeholder="Enter your email" required />
+
+        <label for="message">Message:</label>
+        <textarea id="message" placeholder="Your message" rows="4" required></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+      <div id="formMessage"></div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="myModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h2>This is a Modal</h2>
+      <p>You can add any content here.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
